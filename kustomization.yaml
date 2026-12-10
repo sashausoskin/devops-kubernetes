@@ -3,3 +3,7 @@ kind: Kustomization
 resources:
   - manifests/namespace-exercises.yaml
   - manifests/namespace-project.yaml
+  - image-service
+  - todo-app
+  - todo-backend
+  - todo-broadcaster
