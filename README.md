@@ -50,6 +50,8 @@ Exercises for the [DevOps with Kubernetes](https://courses.mooc.fi/org/uh-cs/cou
 - Exercise 6: https://github.com/sashausoskin/devops-kubernetes/tree/4.6
 - Exercise 7: https://github.com/sashausoskin/devops-kubernetes/tree/4.7
 - Exercise 8: https://github.com/sashausoskin/devops-kubernetes/tree/4.8
+- Exercise 9: https://github.com/sashausoskin/devops-kubernetes/tree/4.9
+- Exercise 10: https://github.com/sashausoskin/devops-kubernetes/tree/4.10
 
 # Exercise 3.9
 
