@@ -8,4 +8,4 @@ resources:
 images:
 - name: IMAGE_VER
   newName: sashausoskin/todo-app
-  newTag: 68043a7ba743918f97adc3ba1890ab7a0fb4cade
+  newTag: deaf739304ec243b252a39c96ac6bf07f52f505e
