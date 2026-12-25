@@ -1,0 +1,11 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: production
+
+resources:
+- ./../../base
+
+images:
+- name: IMAGE_VER
+  newName: sashausoskin/todo-app
+  newTag: 68043a7ba743918f97adc3ba1890ab7a0fb4cade

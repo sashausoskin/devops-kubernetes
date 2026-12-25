@@ -3,13 +3,14 @@ import axios from "axios";
 import type { Todo } from "./types.js";
 
 const destinationUrl = process.env.SERVICE_URL
+const isProduction = process.env.ENVIRONMENT === "PROD"
 
 const handleNewTodo = async (todo: Todo) => {
-    destinationUrl && await axios.post(destinationUrl, {user: "bot", message: `A todo was created: ${todo.todo}`})
+    isProduction && destinationUrl && await axios.post(destinationUrl, {user: "bot", message: `A todo was created: ${todo.todo}`})
 }
 
 const handleTodoUpdate = async (todo: Todo) => {
-    destinationUrl && await axios.post(destinationUrl, {user: "bot", message: `${todo.todo} has been done`})
+    isProduction && destinationUrl && await axios.post(destinationUrl, {user: "bot", message: `${todo.todo} has been done`})
 }
 
 const start = async () => {
