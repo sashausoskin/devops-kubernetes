@@ -5,9 +5,9 @@ namespace: production
 resources:
 - ./../../base
 patches:
-  - path: deployment.yaml
+- path: deployment.yaml
 
 images:
 - name: IMAGE_VER
   newName: sashausoskin/todo-broadcaster
-  newTag: v1
+  newTag: c9eff9f6b3cc9c0f5c97f576fba21a464113fc23
