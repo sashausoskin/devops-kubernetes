@@ -5,9 +5,9 @@ namespace: staging
 resources:
 - ./../../base
 patches:
-  - path: deployment.yaml
+- path: deployment.yaml
 
 images:
 - name: IMAGE_VER
   newName: sashausoskin/todo-broadcaster
-  newTag: v1
+  newTag: deaf739304ec243b252a39c96ac6bf07f52f505e
