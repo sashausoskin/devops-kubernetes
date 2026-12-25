@@ -1,5 +1,7 @@
 Exercises for the [DevOps with Kubernetes](https://courses.mooc.fi/org/uh-cs/courses/devops-with-kubernetes-2026) course.
 
+Configuration files repo for exercise 4.10: https://github.com/sashausoskin/devops-kubernetes-config
+
 # Submissions
 ## Chapter 1
 - Exercise 1: https://github.com/sashausoskin/devops-kubernetes/tree/1.1
@@ -51,7 +53,7 @@ Exercises for the [DevOps with Kubernetes](https://courses.mooc.fi/org/uh-cs/cou
 - Exercise 7: https://github.com/sashausoskin/devops-kubernetes/tree/4.7
 - Exercise 8: https://github.com/sashausoskin/devops-kubernetes/tree/4.8
 - Exercise 9: https://github.com/sashausoskin/devops-kubernetes/tree/4.9
-- Exercise 10: https://github.com/sashausoskin/devops-kubernetes/tree/4.10
+- Exercise 10: https://github.com/sashausoskin/devops-kubernetes/tree/4.10 / https://github.com/sashausoskin/devops-kubernetes-config
 
 # Exercise 3.9
 
