@@ -57,6 +57,7 @@ Configuration files repo for exercise 4.10: https://github.com/sashausoskin/devo
 
 ## Chapter 5
 - Exercise 2: https://github.com/sashausoskin/devops-kubernetes/tree/5.2
+- Exercise 3: https://github.com/sashausoskin/devops-kubernetes/tree/5.3
 
 # Exercise 3.9
 
