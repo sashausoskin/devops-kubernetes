@@ -55,6 +55,9 @@ Configuration files repo for exercise 4.10: https://github.com/sashausoskin/devo
 - Exercise 9: https://github.com/sashausoskin/devops-kubernetes/tree/4.9
 - Exercise 10: https://github.com/sashausoskin/devops-kubernetes/tree/4.10 / https://github.com/sashausoskin/devops-kubernetes-config
 
+## Chapter 5
+- Exercise 2: https://github.com/sashausoskin/devops-kubernetes/tree/5.2
+
 # Exercise 3.9
 
 ## Pros of Google Cloud SQL
