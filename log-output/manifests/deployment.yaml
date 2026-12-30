@@ -26,6 +26,8 @@ spec:
           env:
           - name: PING_PONG_URL
             value: "http://ping-pong-svc:2345"
+          - name: GREETING_URL
+            value: "http://greeter-gateway-istio:80"
           - name: MESSAGE
             valueFrom:
               configMapKeyRef:

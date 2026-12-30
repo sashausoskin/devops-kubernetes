@@ -9,6 +9,7 @@ const string = uuid.v7();
 
 const PORT = process.env.PORT || 3001
 const pingPongUrl = process.env.PING_PONG_URL || 'http://localhost:3000'
+const greetingUrl = process.env.GREETING_URL || 'http://localhost:3002'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const fileLocation = path.join(__dirname, 'config', 'information.txt')
@@ -34,10 +35,16 @@ const getPingPongs = async () => {
     return `Ping / Pongs: ${pingPongs.data}`
 }
 
+const getGreeting = async () => {
+    const greeting = await axios.get(greetingUrl)
+
+    return `greetings: ${greeting.data}`
+}
+
 const app = express()
 
 app.get('/', async (req, res) => {
-    res.send(`${getFileContents()} <br/> ${getMessage()} <br/> ${getStatus()} <br/> ${await getPingPongs()}`)
+    res.send(`${getFileContents()} <br/> ${getMessage()} <br/> ${getStatus()} <br/> ${await getPingPongs()} <br/> ${await getGreeting()}`)
 })
 
 app.get('/healthz', async (req, res) => {
