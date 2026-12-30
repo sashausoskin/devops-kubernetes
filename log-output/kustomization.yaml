@@ -8,4 +8,5 @@ resources:
 - manifests/service.yaml
 images:
 - name: PROJECT/IMAGE
-  newName: sashausoskin/log-output:v14
+  newName: sashausoskin/log-output
+  newTag: 1a4f289aff0ecf4ccfa32d0ce5aca511e8ad5d49
